@@ -19,5 +19,5 @@
 #
 ---
 include:
-    - board: nice_nano
-    - shield: another_ble_chiffre
+    - board: nice_nano//zmk
+      shield: another_ble_chiffre
